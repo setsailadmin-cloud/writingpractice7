@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 7: Practice Exercises | Support & Convincing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .exercise-card {
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .exercise-card:focus-within {
+            border-color: #e11d48;
+            transform: translateY(-2px);
+        }
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+            line-height: 1.6;
+        }
+        .reading-pane {
+            max-height: 400px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: #cbd5e1 transparent;
+        }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .exercise-card { border: 1px solid #e2e8f0; break-inside: avoid; shadow: none; }
+            textarea, input { background: transparent !important; border: 1px solid #cbd5e1 !important; }
+            .reading-pane { max-height: none; overflow: visible; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen pb-20">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-10 no-print">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-xl font-bold text-rose-600 tracking-tight">Writing Workshop</h1>
+                <p class="text-xs text-slate-500 uppercase font-semibold">Lesson 7: Providing Support & Convincing</p>
+            </div>
+            <div class="flex gap-3">
+                <button onclick="window.print()" class="p-2 text-slate-500 hover:text-rose-600 transition-colors" title="Print to PDF">
+                    <i data-lucide="printer" class="w-5 h-5"></i>
+                </button>
+                <button onclick="clearAll()" class="p-2 text-slate-500 hover:text-red-600 transition-colors" title="Clear All">
+                    <i data-lucide="trash-2" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 pt-12 space-y-16">
+        
+        <!-- SECTION: TEXT EXCERPT -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-3 text-slate-400 no-print">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+                <span class="text-xs font-bold uppercase tracking-widest">Reading Reference</span>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                <h3 class="text-lg font-bold mb-4 text-slate-800 italic">Excerpt from “What Does It Really Mean to Learn?”</h3>
+                <div class="reading-pane text-slate-700 leading-relaxed space-y-4 text-sm md:text-base">
+                    <p>I read “Middlemarch” for the first time during my sophomore year of college. I didn’t get it. Why would Dorothea, a young and intelligent woman, marry that annoying old man? How could she be so stupid? No one else in the class seemed to get it, either, and this pushed our professor over the edge. “Of course you don’t understand,” he roared, swilling a Diet Coke. “Trust me, you’ll read this book again when you’re forty, after your first divorce, and you’ll say, ‘Oh, I see!’ ”</p>
+                    <p>Arguably, it’s one of the tragedies of humanities education that so much of it occurs between the ages of eighteen and twenty-two. We don’t teach people to drive at twelve, when they’re carless; why should we make them read novels about life’s regrets when they have none? Yet there’s a theory behind the assignment of “Middlemarch” to sophomores: it’s that knowledge acquired too early gets stored away. Patterns of thinking established now will be retraced later; ideas encountered first in art will prime us for the rest of life.</p>
+                    <p>This sounds chancy and vague, until you reflect on the fact that knowledge almost never arrives at the moment of its application. You take a class in law school today only to argue a complicated case years later; you learn C.P.R. years before saving a drowning man; you read online about how to deter a charging bear, because you never know.</p>
+                    <p>In the mid-twentieth century, Toyota pioneered a methodology called just-in-time manufacturing, according to which car parts were constructed and delivered as close as possible to the hour of assembly. This was maximally efficient because it reduced waste and the cost of storage. But the human mind doesn’t work that way. Knowledge must often molder in our mental warehouses for decades until we figure out what to do with it.</p>
+                    <p>Leslie Valiant, an eminent computer scientist who teaches at Harvard, sees this as a strength. He calls our ability to learn over the long term “educability,” and in his new book, “The Importance of Being Educable,” he argues that it’s key to our success. When we think about what makes our minds special, we tend to focus on intelligence. But if we want to grasp reality in all its complexity, Valiant writes, then “cleverness is not enough.” We need to build capacious and flexible theories about the world—theories that will serve us in new, unanticipated, and strange circumstances—and we do that by gathering diverse kinds of knowledge, often in a slow, additive, serendipitous way, and knitting them together.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: PROVIDING SUPPORT -->
+        <section class="space-y-8">
+            <div class="border-l-4 border-rose-500 pl-4">
+                <h2 class="text-3xl font-black uppercase tracking-tighter italic text-slate-800">Providing Support</h2>
+            </div>
+
+            <div class="exercise-card bg-white p-8 rounded-2xl shadow-sm border border-slate-200 space-y-8">
+                <div class="space-y-4">
+                    <label class="block text-sm font-bold text-slate-700">1. How does the author support his or her ideas?</label>
+                    <textarea id="l7_support_how" class="w-full p-4 rounded-xl border border-slate-200 focus:ring-4 focus:ring-rose-500/10 focus:border-rose-500 outline-none bg-slate-50/50 transition-all" placeholder="Analyze the author's approach to supporting their argument..."></textarea>
+                </div>
+
+                <div class="space-y-4">
+                    <label class="block text-sm font-bold text-slate-700">2. What kind of evidence does he or she provide?</label>
+                    <textarea id="l7_evidence_kind" class="w-full p-4 rounded-xl border border-slate-200 focus:ring-4 focus:ring-rose-500/10 focus:border-rose-500 outline-none bg-slate-50/50 transition-all" placeholder="List the types of evidence found (anecdotal, historical, scientific, etc.)..."></textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: STRATEGIES FOR CONVINCING -->
+        <section class="space-y-8">
+            <div class="border-l-4 border-rose-500 pl-4">
+                <h2 class="text-3xl font-black uppercase tracking-tighter italic text-slate-800">Strategies for Convincing</h2>
+            </div>
+
+            <div class="exercise-card bg-white p-8 rounded-2xl shadow-sm border border-slate-200 space-y-8">
+                <div class="space-y-4">
+                    <label class="block text-sm font-bold text-slate-700">Practice 1: Rhetorical Analysis</label>
+                    <p class="text-xs text-slate-500 italic mb-2">What strategies for convincing do you see at work? (Specific details, credibility, counterarguments, etc.)</p>
+                    <textarea id="l7_convincing_analysis" class="w-full p-4 rounded-xl border border-slate-200 focus:ring-4 focus:ring-rose-500/10 focus:border-rose-500 outline-none bg-slate-50/50 transition-all" placeholder="Evaluate the author's strategies for persuasion..."></textarea>
+                </div>
+            </div>
+
+            <!-- Practice 2: Censorship Stance -->
+            <div class="exercise-card bg-slate-900 p-8 rounded-2xl shadow-xl text-white space-y-8">
+                <div class="flex items-start gap-4">
+                    <div class="bg-rose-500 p-3 rounded-xl">
+                        <i data-lucide="shield-alert" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Practice 2: Argumentation (Censorship)</h3>
+                        <p class="text-rose-200 text-sm mt-1">Develop a stance on Internet censorship.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase text-rose-300">Thesis Statement</label>
+                        <textarea id="l7_censorship_thesis" class="w-full p-4 rounded-xl bg-white/10 border border-white/20 focus:bg-white/20 outline-none text-white placeholder-rose-900/50" rows="2" placeholder="Write your brief thesis statement here..."></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <label class="text-xs font-bold uppercase text-emerald-400">Three Supporting Points</label>
+                            <textarea id="l7_censorship_support" class="w-full p-4 rounded-xl bg-white/5 border border-white/10 focus:border-emerald-500 outline-none text-white" rows="4" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea>
+                        </div>
+                        <div class="space-y-4">
+                            <label class="text-xs font-bold uppercase text-amber-400">Devil’s Advocate (Opposition)</label>
+                            <textarea id="l7_censorship_oppose" class="w-full p-4 rounded-xl bg-white/5 border border-white/10 focus:border-amber-500 outline-none text-white" rows="4" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase text-rose-300">Acknowledgement Paragraph</label>
+                        <p class="text-[10px] text-rose-400 italic mb-2">Write a brief paragraph acknowledging one of the opposition's points.</p>
+                        <textarea id="l7_censorship_ack" class="w-full p-4 rounded-xl bg-white/10 border border-white/20 focus:bg-white/20 outline-none text-white" rows="3" placeholder="While some argue that..."></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Action Button -->
+        <div class="pt-8 flex justify-center no-print">
+            <button onclick="window.print()" class="flex items-center gap-3 px-10 py-5 bg-rose-600 hover:bg-rose-700 text-white font-bold rounded-2xl shadow-xl shadow-rose-200 transition-all transform hover:-translate-y-1 active:scale-95">
+                <i data-lucide="printer" class="w-6 h-6"></i>
+                Save Lesson 7 PDF
+            </button>
+        </div>
+    </main>
+
+    <footer class="max-w-4xl mx-auto px-6 py-12 text-center text-slate-400 text-sm">
+        <p>© 2024 Writing Fundamentals Course. Progress is automatically saved to your browser.</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Persistent Data Logic
+        const inputIds = [
+            'l7_support_how', 'l7_evidence_kind', 'l7_convincing_analysis',
+            'l7_censorship_thesis', 'l7_censorship_support', 'l7_censorship_oppose', 'l7_censorship_ack'
+        ];
+
+        // Load data on start
+        window.onload = () => {
+            inputIds.forEach(id => {
+                const savedValue = localStorage.getItem('lesson7_' + id);
+                if (savedValue) {
+                    document.getElementById(id).value = savedValue;
+                }
+                
+                // Set up event listeners to save on change
+                document.getElementById(id).addEventListener('input', (e) => {
+                    localStorage.setItem('lesson7_' + id, e.target.value);
+                });
+            });
+        };
+
+        function clearAll() {
+            if (confirm('Are you sure you want to clear your Lesson 7 answers?')) {
+                inputIds.forEach(id => {
+                    document.getElementById(id).value = '';
+                    localStorage.removeItem('lesson7_' + id);
+                });
+            }
+        }
+    </script>
+</body>
+</html>
